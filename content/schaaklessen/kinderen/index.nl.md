@@ -5,9 +5,6 @@ description: "Schaaklessen voor kinderen van 8 tot 14 jaar in Leuven. Kleine gro
 
 # Card on the Schaaklessen overview page
 cardTitle: "Kinderen"
-cardText: "8 tot 14 jaar · max. 6 per groep"
-cardHighlight: "Gratis proefles: woensdag 13 januari"
-price: "€200 voor 10 lessen"
 
 # Information blocks. Available icons: people, person, book, clock, calendar, star, location, price
 info:

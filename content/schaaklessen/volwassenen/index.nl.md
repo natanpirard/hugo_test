@@ -5,9 +5,6 @@ description: "Schaaklessen voor volwassenen in Leuven. Groepen van max. 8, grati
 
 # Card on the Schaaklessen overview page
 cardTitle: "Volwassenen"
-cardText: "Beginners of licht gevorderden · max. 8 per groep"
-cardHighlight: "Gratis proefles: woensdag 3 februari"
-price: "€200 voor 10 lessen"
 
 # Information blocks. Available icons: people, person, book, clock, calendar, star, location, price
 info:

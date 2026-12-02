@@ -109,19 +109,24 @@
 // Course overview cards (Schaaklessen page)
 .course-cards {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
   gap: 20px;
-  margin: 2.5rem 0 1rem;
+  max-width: 900px;
+  margin: 2.5rem auto 1rem;
 }
 
 .course-card {
   display: flex;
   flex-direction: column;
-  padding: 25px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 28px 20px;
   border: 2px solid #eaeaea;
   border-top: 6px solid $primary;
   border-radius: 12px;
   background: #fff;
+  text-align: center;
   color: inherit;
   text-decoration: none;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
@@ -135,29 +140,11 @@
 }
 
 .course-card-title {
-  margin: 0 0 0.5rem;
+  margin: 0;
   color: $primary;
 }
 
-.course-card-text {
-  margin: 0 0 0.75rem;
-}
-
-.course-card-highlight {
-  margin: 0 0 0.75rem;
-  font-weight: 700;
-  color: #333;
-}
-
-.course-card-price {
-  margin: 0 0 1rem;
-  font-size: 1.2rem;
-  font-weight: 700;
-  color: #333;
-}
-
 .course-card-more {
-  margin-top: auto;
   font-weight: 600;
   color: $primary;
 }

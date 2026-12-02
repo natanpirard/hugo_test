@@ -5,9 +5,6 @@ description: "Schaaklessen voor studenten en doctorandi in Leuven. Groepen van m
 
 # Card on the Schaaklessen overview page
 cardTitle: "Studenten & doctorandi"
-cardText: "Beginners of licht gevorderden · max. 10 per groep"
-cardHighlight: "Gratis proefles: woensdag 3 februari"
-price: "€150 voor 10 lessen"
 
 # Information blocks. Available icons: people, person, book, clock, calendar, star, location, price
 info:

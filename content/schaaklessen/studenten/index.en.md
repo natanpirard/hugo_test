@@ -5,9 +5,6 @@ weight: 2
 description: "Chess lessons for students and PhD researchers in Leuven. Groups of max. 10, free trial lesson on Wednesday 3 February 2027, 10 lessons of 1.5 hours for €150."
 
 cardTitle: "Students & PhDs"
-cardText: "Beginners or slightly advanced · max. 10 per group"
-cardHighlight: "Free trial lesson: Wednesday 3 February"
-price: "€150 for 10 lessons"
 
 info:
   - icon: person

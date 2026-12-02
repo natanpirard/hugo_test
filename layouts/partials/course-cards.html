@@ -1,6 +1,6 @@
 {{- /*
   On a page with sub-pages (Schaaklessen): one card per sub-page, ordered by
-  "weight". Uses the sub-page's title, cardText, cardHighlight and price.
+  "weight". Shows the sub-page's cardTitle (or title) and a "more info" link.
 */ -}}
 {{ if .IsSection }}
 {{ with .RegularPages.ByWeight }}
@@ -8,9 +8,6 @@
   {{ range . }}
   <a class="course-card" href="{{ .RelPermalink }}">
     <h2 class="course-card-title">{{ .Params.cardTitle | default .Title }}</h2>
-    {{ with .Params.cardText }}<p class="course-card-text">{{ . }}</p>{{ end }}
-    {{ with .Params.cardHighlight }}<p class="course-card-highlight">{{ . }}</p>{{ end }}
-    {{ with .Params.price }}<p class="course-card-price">{{ . }}</p>{{ end }}
     <span class="course-card-more">{{ i18n "more_info" }} →</span>
   </a>
   {{ end }}

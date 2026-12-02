@@ -5,9 +5,6 @@ weight: 3
 description: "Chess lessons for adults in Leuven. Groups of max. 8, free trial lesson on Wednesday 3 February 2027, 10 lessons of 1.5 hours for €200."
 
 cardTitle: "Adults"
-cardText: "Beginners or slightly advanced · max. 8 per group"
-cardHighlight: "Free trial lesson: Wednesday 3 February"
-price: "€200 for 10 lessons"
 
 info:
   - icon: person

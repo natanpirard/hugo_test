@@ -5,9 +5,6 @@ weight: 1
 description: "Chess lessons for children aged 8 to 14 in Leuven. Small groups of max. 6, free trial lesson on Wednesday 13 January 2027, 10 lessons for €200."
 
 cardTitle: "Kids"
-cardText: "Ages 8 to 14 · max. 6 per group"
-cardHighlight: "Free trial lesson: Wednesday 13 January"
-price: "€200 for 10 lessons"
 
 info:
   - icon: person

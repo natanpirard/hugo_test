@@ -97,8 +97,8 @@ Available icons: `people`, `person`, `book`, `clock`, `calendar`, `star`, `locat
 
 ### Courses (Schaaklessen)
 Each course has its own folder under `content/schaaklessen/`. The overview page
-shows a card for every course, using `cardTitle`, `cardText`, `cardHighlight`
-and `price` from the course file; `weight` sets the order. To add a course:
+shows a card for every course with its `cardTitle` and a "Meer info" link;
+`weight` sets the order. To add a course:
 copy a course folder, change the texts, add a sign-up form for it on the
 Inschrijven page, and add it to the menu in `config.toml` (with
 `parent = "lessen"`, so it appears in the dropdown). English course pages set
