@@ -1,8 +1,6 @@
 // Calendar page: builds the month view from the list of events on the page,
 // and hides events that are already over.
-(function () {
-  var root = document.querySelector('.calendar');
-  if (!root) return;
+document.querySelectorAll('.calendar').forEach(function (root) {
 
   var locale = root.dataset.locale || document.documentElement.lang;
   var monthView = root.querySelector('.calendar-month');
@@ -11,7 +9,7 @@
   var selected = root.querySelector('.calendar-selected');
   var selectedTitle = root.querySelector('.calendar-selected-title');
   var selectedEmpty = root.querySelector('.calendar-selected-empty');
-  var selectedList = selected.querySelector('.calendar-list');
+  var selectedList = selected && selected.querySelector('.calendar-list');
   var upcoming = root.querySelector('.calendar-upcoming');
   var items = Array.prototype.slice.call(upcoming.querySelectorAll('.calendar-item'));
 
@@ -31,12 +29,12 @@
   // until the visitor presses "show all".
   var future = items.filter(function (li) { return li.dataset.date >= today; });
   var moreButton = upcoming.querySelector('.calendar-more');
-  var expanded = false;
+  var expanded = root.dataset.collapse === 'false';
 
   function updateUpcoming() {
     items.forEach(function (li) { li.hidden = true; });
     future.forEach(function (li, i) { li.hidden = !expanded && i > 0; });
-    moreButton.hidden = future.length < 2;
+    moreButton.hidden = future.length < 2 || root.dataset.collapse === 'false';
     moreButton.setAttribute('aria-expanded', expanded);
     moreButton.textContent = expanded
       ? moreButton.dataset.less
@@ -50,6 +48,9 @@
 
   updateUpcoming();
   upcoming.querySelector('.calendar-empty').hidden = future.length > 0;
+
+  // The month view is optional ({{< calendar month="false" >}})
+  if (!monthView) return;
 
   // Month view
   var monthFormat = new Intl.DateTimeFormat(locale, { month: 'long', year: 'numeric' });
@@ -149,4 +150,4 @@
 
   render();
   monthView.hidden = false;
-})();
+});

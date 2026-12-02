@@ -1,0 +1,18 @@
+{{- /*
+  Standard page (Schaaklessen, Over ons, Inschrijven, ...):
+  banner, the markdown text, and optionally course cards, info blocks,
+  questions, a button and a form.
+*/ -}}
+{{ partial "hero.html" (dict "page" .) }}
+<div class="container pt-10 pb-12">
+  <div class="row">
+    <div class="col-12 page-body">
+      {{ .Content }}
+      {{ partial "course-cards.html" . }}
+      {{ partial "info-list.html" . }}
+      {{ partial "faq.html" . }}
+      {{ partial "page-button.html" . }}
+      {{ partial "form-embed.html" . }}
+    </div>
+  </div>
+</div>

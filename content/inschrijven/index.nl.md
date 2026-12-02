@@ -12,17 +12,18 @@ description: "Schrijf je in voor de schaaklessen of activiteiten van Grow Throug
 #            that date (optional, handy for events)
 #   form   = link to the Google Form
 forms:
-  - id: "lessen"
-    label: "Schaaklessen"
-    info: "Wekelijkse lessen in groep"
-    text: "Schrijf je in voor onze schaaklessen in groep. Alle praktische info over de lessen vind je op de pagina [Schaaklessen](/schaaklessen/)."
-    form: "https://docs.google.com/forms/d/e/1FAIpQLSeBruBPtjV4xBkq_Ig4xaWeGhzaGMnu_DJTc0Nd4nptMuSgKw/viewform?usp=dialog"
-  - id: "schaaknamiddag"
-    label: "Open schaaknamiddag"
-    info: "Zaterdag 28 november · 14:00–16:00"
-    until: 2026-11-28
-    text: "Iedereen is welkom om een partijtje te komen schaken en een schaakles bij te wonen, met een gratis drankje! Zaterdag 28 november van 14:00 tot 16:00 in Hal 5, Diestsesteenweg 104, 3010 Leuven."
-    form: "https://docs.google.com/forms/d/e/1FAIpQLScqrfz2G7x-LTZIOc8C6ScGjbP1Th9E9NWv-P-Hn8032Tmr6g/viewform?usp=dialog"
+  - id: "kinderen"
+    label: "Kinderen"
+    text: "Schrijf je in voor de gratis proefles en de lessenreeks voor kinderen. Alle info vind je op de pagina [Schaaklessen voor kinderen](/schaaklessen/kinderen/)."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSeBruBPtjV4xBkq_Ig4xaWeGhzaGMnu_DJTc0Nd4nptMuSgKw/viewform"
+  - id: "studenten"
+    label: "Studenten & doctorandi"
+    text: "Schrijf je in voor de gratis proefles en de lessenreeks voor studenten en doctorandi. Alle info vind je op de pagina [Schaaklessen voor studenten en doctorandi](/schaaklessen/studenten/)."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSc-b-jO1gLlmwyGxf5fVuIhwCeStcSxcdSSG_Pdt4WIN7qTMw/viewform"
+  - id: "volwassenen"
+    label: "Volwassenen"
+    text: "Schrijf je in voor de gratis proefles en de lessenreeks voor volwassenen. Alle info vind je op de pagina [Schaaklessen voor volwassenen](/schaaklessen/volwassenen/)."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSfmv7W9wf60U2W4ARifyHieUGLQvC2sUBj0MVawUw_EUjrT1Q/viewform"
 ---
 
 Wil je deelnemen aan onze schaaklessen of aan een van onze activiteiten? Kies hieronder het juiste formulier. Heb je nog vragen? Neem gerust [contact](/contact/) met ons op.

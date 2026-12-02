@@ -76,3 +76,11 @@ other = "Show less"
 other = "Choose a registration form"
 [cal_register]
 other = "Sign up"
+
+[more_info]
+other = "More info"
+
+[menu_overview]
+other = "All chess lessons"
+[menu_open]
+other = "open submenu"

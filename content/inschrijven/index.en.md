@@ -9,17 +9,18 @@ description: "Sign up for the chess lessons or activities of Grow Through Chess 
 # The registration forms (see the Dutch file for an explanation of each field).
 # Keep the "id" the same as in the Dutch file.
 forms:
-  - id: "lessen"
-    label: "Chess lessons"
-    info: "Weekly group lessons"
-    text: "Sign up for our group chess lessons. You'll find all practical information on the [Chess Lessons](/en/chess-lessons/) page."
-    form: "https://docs.google.com/forms/d/e/1FAIpQLSeBruBPtjV4xBkq_Ig4xaWeGhzaGMnu_DJTc0Nd4nptMuSgKw/viewform?usp=dialog"
-  - id: "schaaknamiddag"
-    label: "Open chess afternoon"
-    info: "Saturday 28 November · 14:00–16:00"
-    until: 2026-11-28
-    text: "Everyone is welcome to play a game of chess and attend a chess lesson, with a free drink! Saturday 28 November from 14:00 to 16:00 at Hal 5, Diestsesteenweg 104, 3010 Leuven."
-    form: "https://docs.google.com/forms/d/e/1FAIpQLScqrfz2G7x-LTZIOc8C6ScGjbP1Th9E9NWv-P-Hn8032Tmr6g/viewform?usp=dialog"
+  - id: "kinderen"
+    label: "Kids"
+    text: "Sign up for the free trial lesson and the lesson series for kids. You'll find all information on the [Chess Lessons for Kids](/en/chess-lessons/kids/) page."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSeBruBPtjV4xBkq_Ig4xaWeGhzaGMnu_DJTc0Nd4nptMuSgKw/viewform"
+  - id: "studenten"
+    label: "Students & PhDs"
+    text: "Sign up for the free trial lesson and the lesson series for students and PhD researchers. You'll find all information on the [Chess Lessons for Students and PhD Researchers](/en/chess-lessons/students/) page."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSc-b-jO1gLlmwyGxf5fVuIhwCeStcSxcdSSG_Pdt4WIN7qTMw/viewform"
+  - id: "volwassenen"
+    label: "Adults"
+    text: "Sign up for the free trial lesson and the lesson series for adults. You'll find all information on the [Chess Lessons for Adults](/en/chess-lessons/adults/) page."
+    form: "https://docs.google.com/forms/d/e/1FAIpQLSfmv7W9wf60U2W4ARifyHieUGLQvC2sUBj0MVawUw_EUjrT1Q/viewform"
 ---
 
 Would you like to join our chess lessons or one of our activities? Choose the right form below. Any questions? Feel free to [contact](/en/contact/) us.

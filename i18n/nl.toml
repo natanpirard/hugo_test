@@ -76,3 +76,11 @@ other = "Toon minder"
 other = "Kies een inschrijvingsformulier"
 [cal_register]
 other = "Schrijf je in"
+
+[more_info]
+other = "Meer info"
+
+[menu_overview]
+other = "Alle schaaklessen"
+[menu_open]
+other = "submenu openen"

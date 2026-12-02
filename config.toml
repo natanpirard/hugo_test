@@ -42,26 +42,48 @@ disableKinds = ["taxonomy", "term", "rss"]
       # Default text shown by Google when a page has no "description" of its own.
       description = "Schaaklessen in Leuven voor kinderen, jongeren en volwassenen. Gestructureerde lessen in kleine groepen, van beginners tot gevorderden."
 
+    # Main menu. Items with "parent" appear in the dropdown of the item
+    # with that "identifier".
     [[languages.nl.menu.main]]
       name = "Schaaklessen"
+      identifier = "lessen"
       pageRef = "/schaaklessen"
       weight = 1
     [[languages.nl.menu.main]]
+      name = "Kinderen"
+      parent = "lessen"
+      pageRef = "/schaaklessen/kinderen"
+      weight = 1
+    [[languages.nl.menu.main]]
+      name = "Studenten & doctorandi"
+      parent = "lessen"
+      pageRef = "/schaaklessen/studenten"
+      weight = 2
+    [[languages.nl.menu.main]]
+      name = "Volwassenen"
+      parent = "lessen"
+      pageRef = "/schaaklessen/volwassenen"
+      weight = 3
+    [[languages.nl.menu.main]]
+      name = "Evenementen"
+      pageRef = "/evenementen"
+      weight = 2
+    [[languages.nl.menu.main]]
       name = "Over ons"
       pageRef = "/about"
-      weight = 2
+      weight = 3
     [[languages.nl.menu.main]]
       name = "Inschrijven"
       pageRef = "/inschrijven"
-      weight = 3
+      weight = 4
     [[languages.nl.menu.main]]
       name = "Kalender"
       pageRef = "/kalender"
-      weight = 4
+      weight = 5
     [[languages.nl.menu.main]]
       name = "Contact"
       pageRef = "/contact"
-      weight = 5
+      weight = 6
 
   [languages.en]
     label = "English"
@@ -72,24 +94,44 @@ disableKinds = ["taxonomy", "term", "rss"]
 
     [[languages.en.menu.main]]
       name = "Chess Lessons"
+      identifier = "lessen"
       pageRef = "/schaaklessen"
       weight = 1
     [[languages.en.menu.main]]
+      name = "Kids"
+      parent = "lessen"
+      pageRef = "/schaaklessen/kinderen"
+      weight = 1
+    [[languages.en.menu.main]]
+      name = "Students & PhDs"
+      parent = "lessen"
+      pageRef = "/schaaklessen/studenten"
+      weight = 2
+    [[languages.en.menu.main]]
+      name = "Adults"
+      parent = "lessen"
+      pageRef = "/schaaklessen/volwassenen"
+      weight = 3
+    [[languages.en.menu.main]]
+      name = "Events"
+      pageRef = "/evenementen"
+      weight = 2
+    [[languages.en.menu.main]]
       name = "About Us"
       pageRef = "/about"
-      weight = 2
+      weight = 3
     [[languages.en.menu.main]]
       name = "Sign Up"
       pageRef = "/inschrijven"
-      weight = 3
+      weight = 4
     [[languages.en.menu.main]]
       name = "Calendar"
       pageRef = "/kalender"
-      weight = 4
+      weight = 5
     [[languages.en.menu.main]]
       name = "Contact"
       pageRef = "/contact"
-      weight = 5
+      weight = 6
 
 [markup]
   [markup.goldmark]

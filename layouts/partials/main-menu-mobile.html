@@ -1,13 +1,18 @@
+{{- /* Full-screen menu on phones and tablets (opened with the hamburger button) */ -}}
+{{ $currentPage := . }}
 <div id="main-menu-mobile" class="main-menu-mobile">
   <ul>
-    {{ $currentPage := . }}
     {{ range .Site.Menus.main }}
-    <li class="menu-item-{{ .Name | lower }}{{ if $currentPage.IsMenuCurrent "main" . }} active{{ end }}">
-      <a href="{{.URL}}">
-        {{ .Pre }}
-        <span>{{ .Name }}</span>
-      </a>
+    <li{{ if $currentPage.IsMenuCurrent "main" . }} class="active"{{ end }}>
+      <a href="{{ .URL }}"><span>{{ .Name }}</span></a>
+      {{ if .HasChildren }}
+      <ul class="main-menu-mobile-sub">
+        {{ range .Children }}
+        <li{{ if $currentPage.IsMenuCurrent "main" . }} class="active"{{ end }}><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
+      {{ end }}
     </li>
-    {{end}}
+    {{ end }}
   </ul>
 </div>

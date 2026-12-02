@@ -1,13 +1,27 @@
+{{- /* Desktop menu. Items with sub-items (see config.toml) get a dropdown. */ -}}
+{{ $currentPage := . }}
 <div id="main-menu" class="main-menu">
   <ul>
-    {{ $currentPage := . }}
     {{ range .Site.Menus.main }}
-    <li class="menu-item-{{ .Name | lower }}{{ if or ($currentPage.IsMenuCurrent "main" .) (eq $currentPage.RelPermalink .URL) }} active{{ end }}">
-      <a href="{{.URL}}">
-        {{ .Pre }}
-        <span>{{ .Name }}</span>
-      </a>
+    {{ $active := or ($currentPage.IsMenuCurrent "main" .) ($currentPage.HasMenuCurrent "main" .) }}
+    {{ if .HasChildren }}
+    <li class="has-submenu{{ if $active }} active{{ end }}">
+      <a href="{{ .URL }}"><span>{{ .Name }}</span></a>
+      <button type="button" class="submenu-toggle" aria-expanded="false" aria-controls="submenu-{{ .Identifier }}" aria-label="{{ .Name }}: {{ i18n "menu_open" }}">
+        <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </button>
+      <ul class="submenu" id="submenu-{{ .Identifier }}">
+        <li{{ if $currentPage.IsMenuCurrent "main" . }} class="active"{{ end }}><a href="{{ .URL }}">{{ i18n "menu_overview" }}</a></li>
+        {{ range .Children }}
+        <li{{ if $currentPage.IsMenuCurrent "main" . }} class="active"{{ end }}><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      </ul>
     </li>
-    {{end}}
+    {{ else }}
+    <li{{ if $active }} class="active"{{ end }}>
+      <a href="{{ .URL }}"><span>{{ .Name }}</span></a>
+    </li>
+    {{ end }}
+    {{ end }}
   </ul>
 </div>

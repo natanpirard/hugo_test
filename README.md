@@ -19,7 +19,11 @@ content/                  ← ALL TEXTS OF THE WEBSITE
 ├── homepage/             Home page: the blocks below the big image
 │   ├── 1-schaaklessen.nl.md / .en.md
 │   └── 2-doelen.nl.md       / .en.md
-├── schaaklessen/         "Schaaklessen" page (text + information blocks)
+├── schaaklessen/         "Schaaklessen" overview page (_index.nl.md / _index.en.md)
+│   ├── kinderen/         Course page: kids
+│   ├── studenten/        Course page: students & PhD researchers
+│   └── volwassenen/      Course page: adults
+├── evenementen/          "Evenementen" page (events come from data/calendar.yaml)
 ├── about/                "Over ons" page (text + teachers)
 ├── inschrijven/          "Inschrijven" page (text + Google Form)
 ├── kalender/             "Kalender" page (text; the events are in data/calendar.yaml)
@@ -89,7 +93,21 @@ under `info:`. Each block looks like this:
 ```
 
 To add a block, copy one (all three lines), paste it underneath and change it.
-Available icons: `people`, `book`, `clock`, `location`, `price`.
+Available icons: `people`, `person`, `book`, `clock`, `calendar`, `star`, `location`, `price`, `mail`, `phone`.
+
+### Courses (Schaaklessen)
+Each course has its own folder under `content/schaaklessen/`. The overview page
+shows a card for every course, using `cardTitle`, `cardText`, `cardHighlight`
+and `price` from the course file; `weight` sets the order. To add a course:
+copy a course folder, change the texts, add a sign-up form for it on the
+Inschrijven page, and add it to the menu in `config.toml` (with
+`parent = "lessen"`, so it appears in the dropdown). English course pages set
+their web address with `url:` (starting with `/en/`).
+
+### Events page
+The Evenementen page lists upcoming events from `data/calendar.yaml`
+automatically (only items with `type: event`). Past events disappear by
+themselves.
 
 ### Change the frequently asked questions (Schaaklessen page)
 Under `faq:` in `content/schaaklessen/index.nl.md` (and `.en.md`):

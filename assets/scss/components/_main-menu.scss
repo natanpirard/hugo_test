@@ -1,6 +1,6 @@
 .main-menu {
   display: none;
-  @include media-breakpoint-up(md) {
+  @include media-breakpoint-up(lg) {
     display: block;
   }
   > ul {
@@ -38,4 +38,89 @@
       }
     }
   }
+}
+
+// Dropdown (e.g. Schaaklessen)
+.main-menu > ul > li.has-submenu {
+  position: relative;
+  display: flex;
+  align-items: center;
+  > a {
+    padding-right: 4px;
+  }
+  &.active > a,
+  &.active > .submenu-toggle {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+.submenu-toggle {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  padding: 0 10px 0 4px;
+  border: none;
+  background: none;
+  color: $primary;
+  cursor: pointer;
+  svg {
+    transition: transform 0.15s ease;
+  }
+  &:hover {
+    background: $primary;
+    color: #fff;
+  }
+}
+
+.submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 50;
+  min-width: 240px;
+  margin: 0;
+  padding: 8px 0;
+  list-style: none;
+  background: #fff;
+  border-radius: 0 0 8px 8px;
+  box-shadow: 0 12px 30px rgba(50, 50, 93, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  transition: opacity 0.15s ease, transform 0.15s ease, visibility 0.15s;
+  li a {
+    display: block;
+    padding: 9px 18px;
+    font-size: 0.9rem;
+    color: #333;
+    text-decoration: none;
+    &:hover {
+      background: #f4f7fd;
+      color: $primary;
+    }
+  }
+  li.active a {
+    color: $primary;
+    font-weight: 700;
+  }
+  li:first-child a {
+    font-weight: 600;
+    color: $primary;
+    border-bottom: 1px solid #eaeaea;
+    margin-bottom: 4px;
+  }
+}
+
+.has-submenu:hover > .submenu,
+.has-submenu:focus-within > .submenu,
+.has-submenu.open > .submenu {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.has-submenu.open > .submenu-toggle svg,
+.has-submenu:hover > .submenu-toggle svg {
+  transform: rotate(180deg);
 }

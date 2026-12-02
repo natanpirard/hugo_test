@@ -1,12 +1,19 @@
 {{- /*
   Write {{< calendar >}} in a markdown text to show the calendar.
+  Options:
+    {{< calendar type="event" >}}  only events (or type="lesson": only lessons)
+    {{< calendar month="false" >}} only the list, without the month view
+    {{< calendar collapse="false" >}} show all upcoming items at once
   The events come from data/calendar.yaml.
   Without JavaScript only the list is shown; calendar.js adds the month view
   and hides events that are already over.
 */ -}}
 {{ $events := partial "calendar-events.html" .Page }}
-<div class="calendar" data-locale="{{ site.Language.Locale }}">
+{{ with .Get "type" }}{{ $events = where $events "type" . }}{{ end }}
+{{ $showMonth := ne (.Get "month") "false" }}
+<div class="calendar" data-locale="{{ site.Language.Locale }}"{{ if eq (.Get "collapse") "false" }} data-collapse="false"{{ end }}>
 
+  {{ if $showMonth }}
   <div class="calendar-month" hidden>
     <div class="calendar-header">
       <button type="button" class="calendar-nav" data-step="-1" aria-label="{{ i18n "cal_prev" }}">‹</button>
@@ -25,9 +32,10 @@
       <ul class="calendar-list"></ul>
     </div>
   </div>
+  {{ end }}
 
   <div class="calendar-upcoming">
-    <h2>{{ i18n "cal_upcoming" }}</h2>
+    {{ if $showMonth }}<h2>{{ i18n "cal_upcoming" }}</h2>{{ end }}
     <p class="calendar-empty"{{ if $events }} hidden{{ end }}>{{ i18n "cal_nothing_planned" }}</p>
     <ul class="calendar-list">
       {{ range $events }}

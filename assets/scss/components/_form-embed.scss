@@ -40,13 +40,14 @@
 .form-tab {
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: center;
   gap: 2px;
   padding: 14px 18px;
   border: 2px solid #eaeaea;
   border-radius: 12px;
   background: #fff;
-  text-align: left;
+  text-align: center;
   cursor: pointer;
   transition: border-color 0.15s ease, background-color 0.15s ease;
   &:hover {
