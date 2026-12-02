@@ -65,25 +65,21 @@ disableKinds = ["taxonomy", "term", "rss"]
       pageRef = "/schaaklessen/volwassenen"
       weight = 3
     [[languages.nl.menu.main]]
-      name = "Evenementen"
-      pageRef = "/evenementen"
-      weight = 2
-    [[languages.nl.menu.main]]
       name = "Over ons"
       pageRef = "/about"
-      weight = 3
+      weight = 2
     [[languages.nl.menu.main]]
       name = "Inschrijven"
       pageRef = "/inschrijven"
-      weight = 4
+      weight = 3
     [[languages.nl.menu.main]]
       name = "Kalender"
       pageRef = "/kalender"
-      weight = 5
+      weight = 4
     [[languages.nl.menu.main]]
       name = "Contact"
       pageRef = "/contact"
-      weight = 6
+      weight = 5
 
   [languages.en]
     label = "English"
@@ -113,25 +109,21 @@ disableKinds = ["taxonomy", "term", "rss"]
       pageRef = "/schaaklessen/volwassenen"
       weight = 3
     [[languages.en.menu.main]]
-      name = "Events"
-      pageRef = "/evenementen"
-      weight = 2
-    [[languages.en.menu.main]]
       name = "About Us"
       pageRef = "/about"
-      weight = 3
+      weight = 2
     [[languages.en.menu.main]]
       name = "Sign Up"
       pageRef = "/inschrijven"
-      weight = 4
+      weight = 3
     [[languages.en.menu.main]]
       name = "Calendar"
       pageRef = "/kalender"
-      weight = 5
+      weight = 4
     [[languages.en.menu.main]]
       name = "Contact"
       pageRef = "/contact"
-      weight = 6
+      weight = 5
 
 [markup]
   [markup.goldmark]

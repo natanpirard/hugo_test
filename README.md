@@ -23,7 +23,6 @@ content/                  ← ALL TEXTS OF THE WEBSITE
 │   ├── kinderen/         Course page: kids
 │   ├── studenten/        Course page: students & PhD researchers
 │   └── volwassenen/      Course page: adults
-├── evenementen/          "Evenementen" page (events come from data/calendar.yaml)
 ├── about/                "Over ons" page (text + teachers)
 ├── inschrijven/          "Inschrijven" page (text + Google Form)
 ├── kalender/             "Kalender" page (text; the events are in data/calendar.yaml)
@@ -103,11 +102,6 @@ copy a course folder, change the texts, add a sign-up form for it on the
 Inschrijven page, and add it to the menu in `config.toml` (with
 `parent = "lessen"`, so it appears in the dropdown). English course pages set
 their web address with `url:` (starting with `/en/`).
-
-### Events page
-The Evenementen page lists upcoming events from `data/calendar.yaml`
-automatically (only items with `type: event`). Past events disappear by
-themselves.
 
 ### Change the frequently asked questions (Schaaklessen page)
 Under `faq:` in `content/schaaklessen/index.nl.md` (and `.en.md`):

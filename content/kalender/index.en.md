@@ -1,6 +1,7 @@
 ---
 title: "Calendar"
 slug: "calendar"
+aliases: ["/events/"]
 description: "View the Grow Through Chess calendar: all chess lessons and activities in Leuven at a glance."
 # The events themselves are in data/calendar.yaml
 ---
